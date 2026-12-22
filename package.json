@@ -1,0 +1,12 @@
+{
+  "name": "hevy-repmirror",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RepMirror — see the gap between your planned and completed Hevy training. Read-only.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

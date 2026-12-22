@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RepMirror — Your plan is the promise. Your workout is the proof.</title>
+<meta name="description" content="See exactly what changed between your planned and completed Hevy training — exercise by exercise, set by set.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">RepMirror</div>
+  <div id="account"></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Your plan is the promise.<br>Your workout is the proof.</h1>
+    <p>Connect Hevy and see what changed between the routine you planned and the workout you actually did — missed, partial, added, set by set. Read-only: RepMirror never modifies your training.</p>
+    <div class="cta">
+      <a class="btn primary" href="/api/auth/login">Connect with Hevy</a>
+      <button class="btn" id="demoBtn" type="button">Try the sample report</button>
+    </div>
+    <p class="fine">Permissions requested: read your workouts and routines only (<code>read-workout</code>, <code>read-routine</code>). No write access, no body measurements, no profile scope.</p>
+    <p class="error" id="error" hidden></p>
+  </section>
+  <section id="picker" hidden>
+    <label>Routine (plan)<select id="routineSel"></select></label>
+    <label>Workout (actual)<select id="workoutSel"></select></label>
+    <button class="btn" id="compareBtn" type="button">Compare</button>
+  </section>
+  <section id="result" aria-live="polite"></section>
+</main>
+<footer>RepMirror is an independent Hevy Labs project, not affiliated with Hevy. Your tokens stay server-side in an encrypted cookie; disconnect any time.</footer>
+<script src="/app.js"></script>
+</body>
+</html>
