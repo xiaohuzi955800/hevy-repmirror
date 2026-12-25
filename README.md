@@ -47,9 +47,10 @@ variables in the Netlify site settings:
 | `HEVY_CLIENT_ID` | from the Hevy developer portal OAuth app |
 | `HEVY_CLIENT_SECRET` | from the Hevy developer portal OAuth app |
 | `SESSION_SECRET` | random string, 32+ characters |
-| `APP_ORIGIN` | final production origin, e.g. `https://repmirror.netlify.app` |
+| `APP_ORIGIN` | final production origin, e.g. `https://hevy-repmirror.netlify.app` |
 
 Register the redirect URI in the Hevy app exactly as `APP_ORIGIN + /api/auth/callback`.
+After changing environment variables, trigger a redeploy so the functions pick them up.
 
 ## How matching works
 
