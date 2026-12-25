@@ -34,16 +34,20 @@ node server.mjs          # http://localhost:3000, sample report works without cr
 node --test              # unit tests for the comparison engine
 ```
 
-## Deploy (Vercel, free tier)
+## Deploy (Netlify, free tier)
 
-Static `public/` + serverless functions in `api/`. Set environment variables:
+Import this repo in Netlify ("Import from Git"). `netlify.toml` already sets
+publish directory `public`, functions directory `netlify/functions`, and
+rewrites that keep the `/api/*` paths (including the OAuth callback
+`/api/auth/callback`) unchanged. No build command is needed. Set environment
+variables in the Netlify site settings:
 
 | Variable | Value |
 |---|---|
 | `HEVY_CLIENT_ID` | from the Hevy developer portal OAuth app |
 | `HEVY_CLIENT_SECRET` | from the Hevy developer portal OAuth app |
 | `SESSION_SECRET` | random string, 32+ characters |
-| `APP_ORIGIN` | final production origin, e.g. `https://repmirror.vercel.app` |
+| `APP_ORIGIN` | final production origin, e.g. `https://repmirror.netlify.app` |
 
 Register the redirect URI in the Hevy app exactly as `APP_ORIGIN + /api/auth/callback`.
 

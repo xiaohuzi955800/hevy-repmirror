@@ -23,3 +23,7 @@ Vercel 与 Cloudflare 连接器均未连接（2026-12-22 查 status=not_connecte
 - 域名+OAuth 通后：真实账号联调（字段名以真实响应为准修正 normalize）、截图 3 张（连接页/对照报告/证据+下次清单）、repo 公开、提交材料英文稿。
 - 2027-01-10 前冻结功能，01-14 前提交（不压 01-16 截止）。
 - 可选增强（有余力才做）：多次训练偏差趋势、分享图。砍：AI 建议、写回、社交。
+
+## 2026-12-25 11:55 复查更新
+- Vercel 连接器仍 not_connected（/opt/hatch/bin/vercel status 实查）。主聊同日 11:49 已定：Vercel 等平台国内手机号被拦，改走 Netlify 注册（app.netlify.com/signup，GitHub 登录），11:52 卡在 2 of 3 找不到 Next，主聊正在一步一步带；不再试 Vercel。
+- 本次未重复发 Vercel 连接提醒（避免与主聊当前步骤冲突）。已配触发：hevy-deploy-recheck-1226，2026-12-26 11:55 复查 Netlify 进度；域名拿到后才建 Hevy OAuth 应用，顺序不变。
